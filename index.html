@@ -77,7 +77,9 @@ svg{display:block}
 .hv1 video{width:100%;height:100%;object-fit:cover}
 .hero:after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.28)}
 .intro{position:absolute;inset:0;z-index:3;display:grid;place-items:center;pointer-events:none}
-.intro img{width:360px;filter:drop-shadow(0 26px 40px rgba(0,0,0,.45));animation:logoIn 1.2s cubic-bezier(.2,.8,.2,1) both}
+.intro .marca{color:#fff;text-align:center;line-height:1;text-shadow:0 4px 28px rgba(0,0,0,.45);animation:logoIn 1.2s cubic-bezier(.2,.8,.2,1) both}
+.marca span{display:block;font:500 46px Fredoka;letter-spacing:.01em}
+.marca b{display:block;font:700 104px Fredoka;font-style:italic;transform:skewX(-8deg);letter-spacing:.01em;margin-top:2px}
 @keyframes logoIn{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:none}}
 .hero .wrap{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
 .ht{opacity:0;transform:translateY(24px);animation:txtIn 1s 2.6s cubic-bezier(.2,.8,.2,1) forwards}
@@ -224,7 +226,7 @@ svg{display:block}
 /* aparición */
 .js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i,0)*90ms)}
 .js .rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}.mt,.ann-t{animation:none}.intro{display:none}.ht{opacity:1;transform:none;animation:none}}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}.mt,.ann-t{animation:none}.intro .marca{animation:none}.ht{opacity:1;transform:none;animation:none}}
 /* ---------- celular (por ancho del sitio) ---------- */
 @container (max-width:760px){
   .wrap{padding:0 18px}
@@ -238,7 +240,7 @@ svg{display:block}
   .nav{display:none}
   .hero{height:560px}
   .hv{display:none}.hv1{display:block}
-  .intro img{width:250px}
+  .marca span{font-size:28px}.marca b{font-size:62px}
   .replay{top:14px;bottom:auto;right:12px;padding:6px 11px;font-size:11px}
   .hero .kick{letter-spacing:.12em;font-size:11px}
   .hero .wrap{justify-content:flex-end;padding-bottom:44px}
@@ -327,7 +329,7 @@ svg{display:block}
       <div><video class="av" src="h4.mp4" poster="h4.jpg" muted loop playsinline preload="metadata"></video></div>
     </div>
     <div class="hv1"><video class="av" src="h1.mp4" poster="h1.jpg" muted loop playsinline preload="metadata"></video></div>
-    <div class="intro" id="intro"><img src="logo-r.png" alt=""></div>
+    <div class="intro" id="intro"><h1 class="marca"><span>Peluches</span><b>ME AMA</b></h1></div>
   </section>
 
   <!-- 4 · Categorías -->
